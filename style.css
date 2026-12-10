@@ -157,7 +157,6 @@ thead th { background: #e7eee4; }
   table { min-width: 0; font-size: .875rem; }
   th, td { padding-inline: .23rem; }
   th:last-child, td:last-child { display: none; }
-  .money { white-space: normal; overflow-wrap: anywhere; }
   .mobile-treatment { display: block; margin-top: .2rem; color: var(--muted); font-weight: 400; }
 }
 @media (max-width: 30rem) {
