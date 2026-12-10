@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="referrer" content="no-referrer">
+  <title>PolicyTrap Decoder | Synthetic Case Demonstrator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="policytrap-demo.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap top"><a class="wordmark" href="index.html">Diya Gotecha</a><nav aria-label="Main"><a href="index.html#policytrap">Case study</a></nav></header>
+  <main class="wrap demo" id="main">
+    <p class="eyebrow">Standalone synthetic-case demonstrator</p>
+    <h1>PolicyTrap Decoder</h1>
+    <p class="lede">Choose a preset or enter your own fictional bill amounts to see how one room-rent rule affects the arithmetic.</p>
+    <p class="review"><strong>Scope:</strong> This is a synthetic calculation walkthrough, not a coverage decision or estimate for a real claim. It does not check a policy schedule, eligibility, endorsements or a real bill.</p>
+    <div class="controls">
+      <label for="scenario">Synthetic scenario
+        <select id="scenario" disabled>
+          <option value="standard">Room above allowance</option>
+          <option value="within">Room at allowance</option>
+          <option value="cover">Available cover limits estimate</option>
+          <option value="diagnostics">Room-linked diagnostics</option>
+          <option value="missing">Missing tariff evidence</option>
+          <option value="custom">Enter my own sample</option>
+        </select>
+      </label>
+    </div>
+    <form class="sample-form" id="custom-sample" hidden autocomplete="off">
+      <h2>Custom sample bill</h2>
+      <p>Enter fictional amounts in rupees, without commas, with up to two decimal places. The demo treats each amount as eligible before applying the room-rent rule.</p>
+      <div class="sample-grid">
+        <label>Actual daily room rate (₹)<input name="actual" inputmode="decimal" pattern="[0-9]{1,9}([.][0-9]{1,2})?" value="10000" required></label>
+        <label>Daily room allowance (₹)<input name="entitled" inputmode="decimal" pattern="[0-9]{1,9}([.][0-9]{1,2})?" value="5000" required></label>
+        <label>Days at this rate<input name="days" inputmode="numeric" pattern="[0-9]{1,3}" value="2" required></label>
+        <label>Available inpatient cover (₹)<input name="cover" inputmode="decimal" pattern="[0-9]{1,9}([.][0-9]{1,2})?" value="200000" required></label>
+      </div>
+      <fieldset>
+        <legend>Other bill charges</legend>
+        <p>Enter 0 for any charge that does not apply. Choose “Unknown” if a tariff has yet to be confirmed.</p>
+        <div id="sample-items"></div>
+      </fieldset>
+      <button type="submit">Calculate sample</button>
+    </form>
+    <dl class="inputs" id="inputs" aria-label="Scenario inputs"></dl>
+    <div id="status" role="status" aria-atomic="true">The interactive demo needs JavaScript. If the case selector stays unavailable, open the local file in a browser with JavaScript enabled.</div>
+    <div id="result"></div>
+    <div class="evidence">
+      <p><strong>Evidence from the Python prototype</strong> · ICICI Lombard Complete Health Insurance, UIN ICIHLIP23144V072223.</p>
+      <div class="actions"><a class="text-link" href="https://www.icicilombard.com/docs/default-source/default-document-library/icihlip23144v072223-icici-lombard-complete-health-insurance.pdf#page=5">PDF page 5 · Room-rent rule</a><a class="text-link" href="https://www.icicilombard.com/docs/default-source/default-document-library/icihlip23144v072223-icici-lombard-complete-health-insurance.pdf#page=32">PDF page 32 · Claims administration</a></div>
+      <p>This browser walkthrough uses fictional amounts entered by the visitor. It illustrates arithmetic and review decisions only. PDF fingerprint and clause verification happen in the local Python prototype, not in this page.</p>
+    </div>
+  </main>
+  <footer class="wrap foot"><a href="index.html#policytrap">Back to PolicyTrap case study</a><span>Sample calculator · Fictional inputs</span></footer>
+</body>
+</html>

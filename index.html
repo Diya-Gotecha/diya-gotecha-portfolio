@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Diya Gotecha works with customers to map business workflows, connect systems and deliver practical software solutions.">
+  <link rel="canonical" href="https://diya-gotecha.github.io/diya-gotecha-portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Diya Gotecha">
+  <meta property="og:title" content="Diya Gotecha | Customer-facing Engineering">
+  <meta property="og:description" content="Customer-facing systems integration and applied AI delivery, from workflow discovery through rollout and support.">
+  <meta property="og:url" content="https://diya-gotecha.github.io/diya-gotecha-portfolio/">
+  <meta property="og:image" content="https://diya-gotecha.github.io/diya-gotecha-portfolio/portfolio-portrait.png">
+  <meta property="og:image:alt" content="Diya Gotecha, customer-facing engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Diya Gotecha | Customer-facing Engineering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap top">
+    <a class="wordmark" href="#main">Diya Gotecha</a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="intro">
+      <div>
+        <p class="eyebrow">Customer-facing engineering · Integrations · Applied AI</p>
+        <h1 id="intro">I turn operational problems into software teams can use.</h1>
+        <p class="lede">I’m Diya Gotecha. I help teams connect systems and make operational workflows easier to run, from discovery and process mapping through integration, UAT, rollout and production support.</p>
+        <p class="lede lede-secondary">My focus is practical: connect the systems teams already rely on, reduce manual handoffs and make new workflows easier to adopt.</p>
+        <div class="actions">
+          <a class="button" href="#work">Explore selected work</a>
+          <a class="text-link" href="#contact">Get in touch</a>
+        </div>
+        <p class="location">Based in Ahmedabad · Open to FDE, customer engineering and implementation roles in India, Dubai and Europe</p>
+      </div>
+      <figure class="portrait"><img src="portfolio-portrait.png" alt="Portrait of Diya Gotecha" width="1254" height="1254"></figure>
+    </section>
+
+    <section class="wrap work" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Selected work</p><h2 id="work-title">Delivery in real workflows</h2></div>
+        <p>Customer implementations and independent projects, with the scope and status of each made explicit.</p>
+      </div>
+
+      <article class="case manufacturing" id="manufacturing" aria-labelledby="manufacturing-title">
+        <div class="case-heading">
+          <p class="eyebrow">Client implementation · Details generalized</p>
+          <h3 id="manufacturing-title">Connecting key workflows in manufacturing</h3>
+          <p>A manufacturing client was bringing operational work into a shared ERP while retaining the finance and HR systems required by its processes.</p>
+        </div>
+
+        <div class="role-panel">
+          <h4>My role</h4>
+          <p>I implemented a sales-system webhook sync, supported finance and HR integrations, and worked with stakeholders on process mapping, UAT, rollout and production support.</p>
+        </div>
+
+        <div class="delivery-grid" aria-label="Solution areas">
+          <section>
+            <h4>Integrations</h4>
+            <ul>
+              <li>Implemented a webhook-based sync between sales and the ERP workflow.</li>
+              <li>Supported finance and HR system integrations.</li>
+            </ul>
+          </section>
+          <section>
+            <h4>Operational workflows</h4>
+            <p>Contributed to mapping connected manufacturing, quality and document processes as part of a broader ERP implementation.</p>
+          </section>
+          <section>
+            <h4>Validation and rollout</h4>
+            <p>Worked with stakeholders to map requirements, review the workflows in user acceptance testing, support rollout and help resolve issues in production.</p>
+          </section>
+        </div>
+
+        <div class="outcomes-heading">
+          <h4>Client-reported impact</h4>
+          <p>Feedback described less repetitive administration in selected workflows and recognized my delivery ownership and support through rollout.</p>
+        </div>
+      </article>
+
+      <div class="case-grid">
+        <article class="case project gita" id="gita-talk" aria-labelledby="gita-title">
+          <p class="eyebrow">Independent project · Browser-based guide</p>
+          <h3 id="gita-title">Gita Talk</h3>
+          <p class="problem"><strong>Problem:</strong> help people explore an everyday question through a relevant Bhagavad Gita verse and a practical reflection.</p>
+          <p>The current browser-first version matches questions against a reviewed set of four verses and eleven topic reflections. It displays the stored verse, Sanskrit, transliteration and meaning alongside a reflection and next step. An optional on-device FLAN-T5-small model chooses between two prewritten next steps; it does not select the verse or generate the answer.</p>
+          <ul class="tags" aria-label="Technologies used"><li>JavaScript</li><li>Browser retrieval</li><li>Transformers.js · optional model</li></ul>
+          <p class="limitation"><strong>Scope:</strong> the guide covers only the reviewed collection. Core replies work without the model; opting in downloads about 110 MB of model files. This is a reflection guide, not an authoritative religious or professional source.</p>
+          <div class="actions project-actions">
+            <a class="button secondary" href="https://gita-talk-nine.vercel.app/" target="_blank" rel="noopener noreferrer">Open current app</a>
+          </div>
+        </article>
+
+        <article class="case project policy" id="policytrap" aria-labelledby="policy-title">
+          <p class="eyebrow">Python prototype · Public guide · Synthetic calculator</p>
+          <h3 id="policy-title">PolicyTrap Decoder</h3>
+          <p class="problem"><strong>Problem:</strong> make one room-rent rule easier to inspect against a hospital bill, with arithmetic and policy wording that can be checked.</p>
+          <p>The local Python prototype verifies the reviewed policy PDF, calculates the room cap and related eligible charges in integer paise, and cites the pages used. It withholds an estimate when tariff evidence is missing or a diagnostic charge needs review. The project handoff records 12 automated tests covering the calculation and evidence checks.</p>
+          <p class="scope"><strong>Scope:</strong> the Python prototype covers one inpatient room-rent rule from one policy. The public guide presents that reviewed rule. This portfolio also includes a separate calculator with fictional bill inputs; it does not read a real policy schedule or decide actual coverage.</p>
+          <p class="limitation"><strong>Roadmap:</strong> bill extraction, broader policy search and additional reviewed rules.</p>
+          <div class="actions project-actions">
+            <a class="button secondary" href="https://github.com/Diya-Gotecha/PolicyTrap-Decoder" target="_blank" rel="noopener noreferrer">View Python source</a>
+            <a class="text-link" href="https://diya-gotecha.github.io/PolicyTrap-Decoder/" target="_blank" rel="noopener noreferrer">Open public room-rent guide</a>
+            <a class="text-link" href="policytrap-demo.html">Try the synthetic calculator</a>
+            <a class="text-link" href="https://www.icicilombard.com/docs/default-source/default-document-library/icihlip23144v072223-icici-lombard-complete-health-insurance.pdf#page=5" target="_blank" rel="noopener noreferrer">Open cited policy wording</a>
+            <a class="text-link" href="https://www.icicilombard.com/docs/default-source/default-document-library/icihlip23144v072223-icici-lombard-complete-health-insurance.pdf#page=32" target="_blank" rel="noopener noreferrer">Check claims page</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Experience</p><h2 id="experience-title">Customer work, end to end</h2></div>
+        <p>I help teams turn business needs into scoped workflows, working integrations and changes people can use.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-date">Jan 2025 – Present</div>
+          <div>
+            <h3>Software Developer → Software Developer Level 1</h3>
+            <p class="timeline-org">Surekha Technologies · Promoted July 2026</p>
+            <p>Client workshops, requirements mapping, solution delivery, integrations, workflow automation, UAT, rollout and production support across 4+ client projects.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">Oct 2024 – Jan 2025</div>
+          <div>
+            <h3>Data Visualization Intern</h3>
+            <p class="timeline-org">Infosys Springboard</p>
+            <p>Built Power BI dashboards and cleaned and validated operational data for reporting.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">2025</div>
+          <div>
+            <h3>B.E. Computer Engineering</h3>
+            <p class="timeline-org">G H Patel College of Engineering &amp; Technology</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap skills" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Skills with project evidence</p><h2 id="skills-title">What I bring to product teams</h2></div>
+      </div>
+      <p class="skills-intro">I translate customer pain into clear requirements, connect the systems around a product and help teams adopt changes through testing and rollout.</p>
+      <div class="skill-grid">
+        <article><h3>Customer delivery</h3><p>Discovery workshops, requirements gathering, process mapping, stakeholder coordination, UAT, rollout and support.</p></article>
+        <article><h3>Integrations</h3><p>REST APIs, webhooks and data synchronization across business systems.</p></article>
+        <article><h3>Build and prototype</h3><p>Python, JavaScript, SQL and PostgreSQL across professional delivery and independent projects.</p></article>
+        <article><h3>Applied AI</h3><p>Conversational AI experiences and policy-analysis demos in independent projects.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s talk about your customer workflows.</h2><p>Open to forward-deployed, customer engineering, solutions and implementation roles.</p></div>
+      <div class="actions"><a class="button" href="mailto:diyag1393@gmail.com">Email Diya</a><a class="text-link" href="https://www.linkedin.com/in/diya-gotecha-2a6300237/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="text-link" href="https://github.com/Diya-Gotecha" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </section>
+  </main>
+  <footer class="wrap foot"><span>Diya Gotecha</span><span>Customer-facing engineering · Integrations · Applied AI</span></footer>
+</body>
+</html>
