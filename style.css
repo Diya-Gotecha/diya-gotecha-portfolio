@@ -135,9 +135,9 @@ thead th { background: #e7eee4; }
 }
 @media (max-width: 39rem) {
   .wrap { width: calc(100% - 2rem); }
-  .top { min-height: 3.7rem; flex-wrap: wrap; padding-block: .6rem; }
+  .top { min-height: 3.7rem; flex-wrap: wrap; row-gap: .25rem; padding-block: .6rem; }
   nav { gap: .25rem .7rem; flex-wrap: wrap; }
-  nav a { min-height: 2rem; font-size: .9rem; }
+  nav a { font-size: .9rem; }
   .hero, .case-grid { grid-template-columns: 1fr; }
   .hero { padding-block: 2.8rem 2rem; }
   h1 { font-size: clamp(2.55rem, 11vw, 3.5rem); }
@@ -153,8 +153,15 @@ thead th { background: #e7eee4; }
   .contact { display: block; }
   .contact .actions { gap: .3rem .75rem; }
   .inputs, .totals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .inputs div:last-child, .totals div:last-child { grid-column: 1 / -1; }
   table { min-width: 0; font-size: .875rem; }
   th, td { padding-inline: .23rem; }
   th:last-child, td:last-child { display: none; }
+  .money { white-space: normal; overflow-wrap: anywhere; }
   .mobile-treatment { display: block; margin-top: .2rem; color: var(--muted); font-weight: 400; }
+}
+@media (max-width: 30rem) {
+  .sample-charge { grid-template-columns: 1fr; gap: .45rem; }
+  .sample-charge + .sample-charge { margin-top: .85rem; padding-top: .85rem; border-top: 1px solid var(--line); }
+  .sample-charge p { padding-bottom: 0; }
 }
